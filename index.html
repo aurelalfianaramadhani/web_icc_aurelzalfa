@@ -906,8 +906,9 @@ footer a:hover {color:#e0c17d}
   </div>
 
   <div class="filter-buttons">
-   <button class="filter-btn active" data-filter="all">Semua</button>
+   <button class="filter-btn active" data-filter="all">Semua Kategori</button>
    <button class="filter-btn" data-filter="latihan">Latihan</button>
+   <button class="filter-btn" data-filter="pembelajaran">Pembelajaran</button>
    <button class="filter-btn" data-filter="karya">Hasil Karya</button>
    <button class="filter-btn" data-filter="lomba">Perlombaan</button>
    <button class="filter-btn" data-filter="kunjungan">Kunjungan</button>
@@ -918,6 +919,16 @@ footer a:hover {color:#e0c17d}
     <img src="images/latihan1.jpg" alt="Latihan kaligrafi"
     onerror="this.style.background='#d4ded2'">
     <div class="gallery-caption">Kegiatan Latihan</div>
+   </div>
+   <div class="gallery-item" data-category="pembelajaran">
+    <img src="images/pembelajaran.jpg" alt="Peserta belajar kaligrafi bersama instruktur"
+    onerror="this.style.background='#d8d0bc'">
+    <div class="gallery-caption">Proses Pembelajaran</div>
+   </div>
+   <div class="gallery-item" data-category="pembelajaran">
+    <img src="images/pembelajaran2.jpg" alt="Instruktur membimbing peserta dalam pembelajaran kaligrafi"
+    onerror="this.style.background='#d8d0bc'">
+    <div class="gallery-caption">Kegiatan Pembelajaran</div>
    </div>
    <div class="gallery-item" data-category="karya">
     <img src="images/karya1.jpg" alt="Hasil karya peserta"
@@ -985,9 +996,9 @@ footer a:hover {color:#e0c17d}
     <div class="gallery-caption">Dokumentasi Festival Araby 2022</div>
    </div>
    <div class="gallery-item" data-category="latihan">
-    <img src="images/latihan2.jpg" alt="Pembelajaran kaligrafi"
+    <img src="images/latihan2.jpg" alt="Kegiatan latihan kaligrafi"
     onerror="this.style.background='#d8d0bc'">
-    <div class="gallery-caption">Proses Pembelajaran</div>
+    <div class="gallery-caption">Kegiatan Latihan</div>
    </div>
    <div class="gallery-item" data-category="kunjungan">
     <img src="images/kunjungan1.jpg" alt="Kunjungan sanggar"
@@ -1274,8 +1285,16 @@ const filterButtons = document.querySelectorAll('.filter-btn');
 const galleryItems = document.querySelectorAll('.gallery-item');
 
 const applyGalleryFilter = filter => {
+  const shownCategories = new Set();
+
   galleryItems.forEach(item => {
-    const show = filter === 'all' || item.dataset.category === filter;
+    let show = item.dataset.category === filter;
+
+    if (filter === 'all') {
+      show = !shownCategories.has(item.dataset.category);
+      shownCategories.add(item.dataset.category);
+    }
+
     item.classList.toggle('hide', !show);
   });
 };
