@@ -363,13 +363,16 @@ header:after {
   position:absolute;bottom:0;left:0;width:100%;
   padding:35px 17px 15px;color:white;font-size:12px;font-weight:600;
   background:linear-gradient(transparent,rgba(0,0,0,.8));
+  cursor:pointer;
 }
+.gallery-caption:focus-visible {outline:2px solid white;outline-offset:-4px}
 .gallery-item.hide {display:none}
-.gallery-item:after {
-  content:"⊕";position:absolute;right:15px;top:12px;
-  color:white;font-size:23px;opacity:0;transition:.3s;
+.gallery-zoom {
+  position:absolute;right:12px;top:10px;z-index:1;
+  border:0;background:rgba(0,0,0,.4);color:white;font-size:23px;
+  line-height:1;padding:5px;cursor:zoom-in;
 }
-.gallery-item:hover:after {opacity:1}
+.gallery-zoom:focus-visible {outline:2px solid white}
 
 /* LIGHTBOX */
 .lightbox {
@@ -932,10 +935,65 @@ footer a:hover {color:#e0c17d}
     onerror="this.style.background='#e5d7b7'">
     <div class="gallery-caption">Hasil Karya Kaligrafi</div>
    </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-ayat-dekoratif-1.jpeg" alt="Karya kaligrafi ayat Al-Qur'an dengan hiasan warna-warni"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Kaligrafi Ayat Al-Qur'an Dekoratif</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-kaligrafi-kontemporer.jpeg" alt="Karya kaligrafi kontemporer dengan warna cerah"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Karya Kaligrafi Kontemporer</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-ayat-dekoratif-2.jpeg" alt="Karya kaligrafi ayat Al-Qur'an dalam bingkai ornamen"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Kaligrafi Ayat Al-Qur'an</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-santri-1.jpeg" alt="Santri memegang hasil karya kaligrafi"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Santri bersama Karya Kaligrafi</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-santri-2.jpeg" alt="Peserta menunjukkan karya kaligrafi hias"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Karya Kaligrafi Peserta</div>
+   </div>
    <div class="gallery-item" data-category="lomba">
     <img src="images/lomba1.jpg" alt="Perlombaan kaligrafi"
     onerror="this.style.background='#c5d4c8'">
     <div class="gallery-caption">Dokumentasi Perlombaan</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-festival-araby.jpeg" alt="Peserta meraih penghargaan di Festival Araby"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Prestasi Festival Araby</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-mamsaka-2026.jpeg" alt="Juara kaligrafi Festival Anak Sholeh Muhammadiyah Lamongan 2026"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Festival Anak Sholeh Muhammadiyah 2026</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-ramadhan-fair-2023.jpeg" alt="Juara 2 kaligrafi UII Ramadhan Fair 2023"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Juara 2 UII Ramadhan Fair 2023</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-smada-2024.jpeg" alt="Juara 1 kaligrafi kategori SMA se-Jawa Timur 2024"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Juara 1 SMADA Muslim Competition 2024</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-fai-got-talent-2025.jpeg" alt="Juara 1 kaligrafi FAI Got Talent 2025"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Juara 1 FAI Got Talent 2025</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-festival-araby-2022.jpeg" alt="Peserta Festival Araby 2022 membawa piala"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Dokumentasi Festival Araby 2022</div>
    </div>
    <div class="gallery-item" data-category="latihan">
     <img src="images/latihan2.jpg" alt="Pembelajaran kaligrafi"
@@ -948,7 +1006,7 @@ footer a:hover {color:#e0c17d}
     <div class="gallery-caption">Kunjungan Sanggar</div>
    </div>
    <div class="gallery-item" data-category="karya">
-    <img src="images/hero.jpg" alt="Karya seni kaligrafi"
+    <img src="images/karya2.jpg" alt="Karya seni kaligrafi"
     onerror="this.style.background='#e5d7b7'">
     <div class="gallery-caption">Karya Seni Kaligrafi</div>
    </div>
@@ -1226,27 +1284,63 @@ backTop.addEventListener('click', () => {
 const filterButtons = document.querySelectorAll('.filter-btn');
 const galleryItems = document.querySelectorAll('.gallery-item');
 
+const applyGalleryFilter = filter => {
+  galleryItems.forEach(item => {
+    const show = filter === 'all' || item.dataset.category === filter;
+    item.classList.toggle('hide', !show);
+  });
+};
+
+const selectGalleryFilter = filter => {
+  filterButtons.forEach(button => {
+    button.classList.toggle('active', button.dataset.filter === filter);
+  });
+  applyGalleryFilter(filter);
+};
+
 filterButtons.forEach(button => {
   button.addEventListener('click', () => {
-    filterButtons.forEach(btn => btn.classList.remove('active'));
-    button.classList.add('active');
-
-    const filter = button.dataset.filter;
-
-    galleryItems.forEach(item => {
-      const show = filter === 'all' || item.dataset.category === filter;
-      item.classList.toggle('hide', !show);
-    });
+    selectGalleryFilter(button.dataset.filter);
   });
 });
+
+applyGalleryFilter('all');
 
 // LIGHTBOX GALERI
 const lightbox = document.getElementById('lightbox');
 const lightboxImage = document.getElementById('lightboxImage');
 
 galleryItems.forEach(item => {
-  item.addEventListener('click', () => {
-    const img = item.querySelector('img');
+  const img = item.querySelector('img');
+  const caption = item.querySelector('.gallery-caption');
+  const category = item.dataset.category;
+  const categoryButton = Array.from(filterButtons).find(button => button.dataset.filter === category);
+  const categoryLabel = categoryButton ? categoryButton.textContent.trim() : category;
+  const zoomButton = document.createElement('button');
+
+  caption.setAttribute('role', 'button');
+  caption.setAttribute('aria-label', `Lihat semua foto: ${categoryLabel}`);
+  caption.tabIndex = 0;
+  caption.addEventListener('click', event => {
+    event.stopPropagation();
+    selectGalleryFilter(category);
+  });
+  caption.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      selectGalleryFilter(category);
+    }
+  });
+
+  item.addEventListener('click', () => selectGalleryFilter(category));
+
+  zoomButton.className = 'gallery-zoom';
+  zoomButton.type = 'button';
+  zoomButton.textContent = '⊕';
+  zoomButton.setAttribute('aria-label', `Perbesar foto: ${img.alt}`);
+  item.appendChild(zoomButton);
+  zoomButton.addEventListener('click', event => {
+    event.stopPropagation();
     lightboxImage.src = img.src;
     lightboxImage.alt = img.alt;
     lightbox.classList.add('show');
