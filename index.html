@@ -402,14 +402,16 @@ header:after {
 
 /* ORGANIZATION */
 .organization {background:var(--ivory)}
-.org-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.org-grid {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:40px}
 .org-card {
-  position:relative;overflow:hidden;
+  position:relative;overflow:hidden;grid-column:span 2;
   text-align:center;padding:30px 20px;background:white;
   border:1px solid #ece9df;box-shadow:var(--shadow);
   transition:translate .3s,box-shadow .3s;
 }
 .org-card:hover,.contact-box:hover {translate:0 -5px;box-shadow:0 18px 42px rgba(5,48,36,.14)}
+.org-grid > .org-card:nth-last-child(2) {grid-column:2/span 2}
+.org-grid > .org-card:last-child {grid-column:4/span 2}
 .org-avatar {
   width:90px;height:90px;border-radius:50%;
   background:linear-gradient(135deg,var(--green),var(--dark));
@@ -618,6 +620,8 @@ footer a:hover {color:#e0c17d}
   .card-grid {grid-template-columns:1fr}
   .info-card.development-card {grid-column:auto;width:100%}
   .achievement-grid,.org-grid {grid-template-columns:1fr 1fr}
+  .org-grid > .org-card {grid-column:auto}
+  .org-grid > .org-card:nth-last-child(-n+2) {grid-column:auto}
   .creator-grid {gap:14px}
   .creator-card {gap:12px;padding:10px}
   .creator-card img {width:92px;height:126px}
