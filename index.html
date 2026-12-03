@@ -1,0 +1,1076 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Islamic Calligraphy Center Pondok Pesantren Karangasem Paciran Lamongan. Mengembangkan bakat, melestarikan seni kaligrafi Islam.">
+<title>ICC | Islamic Calligraphy Center</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #075b43;
+  --dark: #073c30;
+  --deep: #062e26;
+  --gold: #c5a15a;
+  --cream: #f7f3e9;
+  --ivory: #fffdf7;
+  --text: #243b32;
+  --muted: #748078;
+  --shadow: 0 12px 35px rgba(5,48,36,.10);
+}
+
+* {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body {
+  font-family:'DM Sans',sans-serif;
+  background:var(--ivory);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+a {text-decoration:none;color:inherit}
+button {font:inherit;cursor:pointer}
+img {max-width:100%;display:block}
+section {padding:95px 8%;scroll-margin-top:75px}
+.container {max-width:1200px;margin:auto}
+.section-tag {
+  color:var(--gold);font-weight:700;letter-spacing:3px;
+  text-transform:uppercase;font-size:11px;margin-bottom:12px;
+}
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(30px,4vw,43px);
+  color:var(--dark);line-height:1.2;margin-bottom:17px;
+}
+.section-desc {color:var(--muted);max-width:650px;font-size:14px}
+.center {text-align:center}
+.center .section-desc {margin:auto}
+.gold-line {width:65px;height:3px;background:var(--gold);margin:20px 0}
+.center .gold-line {margin:20px auto}
+
+/* NAVBAR */
+header {
+  position:fixed;top:0;left:0;width:100%;z-index:1000;
+  background:rgba(255,253,247,.96);
+  backdrop-filter:blur(12px);
+  box-shadow:0 3px 20px rgba(0,0,0,.06);
+}
+.navbar {
+  height:76px;padding:0 8%;display:flex;
+  align-items:center;justify-content:space-between;
+  max-width:1500px;margin:auto;
+}
+.logo {display:flex;align-items:center;gap:11px}
+.logo-mark {
+  width:43px;height:43px;border:1px solid var(--gold);
+  background:var(--green);color:white;border-radius:50%;
+  display:grid;place-items:center;font-family:'Amiri',serif;
+  font-size:24px;
+}
+.logo-text strong {display:block;color:var(--dark);font-size:18px;letter-spacing:2px}
+.logo-text small {font-size:9px;letter-spacing:1.3px;color:var(--gold)}
+.nav-links {display:flex;align-items:center;gap:24px}
+.nav-links a {font-size:12px;font-weight:600;transition:.3s}
+.nav-links a:hover {color:var(--gold)}
+.nav-contact {
+  background:var(--green);color:white!important;
+  padding:10px 19px;border-radius:3px;
+}
+.menu-btn {display:none;background:none;border:0;font-size:27px;color:var(--green)}
+
+/* HERO */
+.hero {
+  min-height:720px;height:100vh;max-height:900px;
+  position:relative;display:flex;align-items:center;
+  background:
+  linear-gradient(90deg,rgba(3,39,30,.95) 0%,rgba(3,39,30,.84) 47%,rgba(3,39,30,.32) 100%),
+  url('images/hero.jpg') center/cover no-repeat,
+  var(--dark);
+  padding:120px 8% 75px;color:white;
+}
+.hero:before {
+  content:"";position:absolute;inset:15px;
+  border:1px solid rgba(197,161,90,.35);pointer-events:none;
+}
+.hero:after {
+  content:"۞";position:absolute;right:8%;top:18%;
+  color:rgba(220,190,125,.15);font-size:220px;
+  font-family:'Amiri',serif;pointer-events:none;
+}
+.hero-content {position:relative;z-index:2;max-width:700px}
+.hero-label {
+  color:#e1c88e;letter-spacing:4px;font-size:11px;
+  text-transform:uppercase;margin-bottom:22px;
+}
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(42px,6vw,73px);line-height:1.13;
+  margin-bottom:23px;
+}
+.hero h1 span {color:#d8b86e}
+.hero p {font-size:14px;color:#e1e8e2;max-width:550px;margin-bottom:30px}
+.hero-buttons {display:flex;gap:13px;flex-wrap:wrap}
+.btn {
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 25px;font-size:12px;font-weight:700;
+  letter-spacing:.5px;transition:.3s;border:1px solid transparent;
+}
+.btn-gold {background:var(--gold);color:var(--deep)}
+.btn-outline {border-color:rgba(255,255,255,.65);color:white}
+.btn:hover {transform:translateY(-3px);filter:brightness(1.1)}
+.hero-note {margin-top:65px;color:#e0d5b9;font-size:11px;letter-spacing:2px}
+
+/* ORNAMENT */
+.ornament {
+  text-align:center;color:var(--gold);font-family:'Amiri',serif;
+  font-size:26px;letter-spacing:9px;margin:15px 0;
+}
+
+/* PROFIL */
+.about {background:var(--cream)}
+.about-grid {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:65px;align-items:center;
+}
+.about-image {position:relative;padding:0 20px 20px 0}
+.about-image img {
+  width:100%;height:430px;object-fit:cover;
+  border-radius:4px;background:#e2dfd1;
+}
+.about-image:after {
+  content:"";position:absolute;right:0;bottom:0;
+  width:75%;height:80%;border:2px solid var(--gold);z-index:0;
+}
+.about-image img {position:relative;z-index:1}
+.about-copy {position:relative;z-index:1}
+.about-copy p {font-size:14px;color:#66746c;margin-bottom:17px;text-align:justify}
+.about-highlight {
+  border-left:3px solid var(--gold);padding:15px 20px;
+  background:rgba(255,255,255,.6);margin-top:22px;
+  color:var(--dark);font-family:'Playfair Display',serif;font-style:italic;
+}
+
+/* SEJARAH */
+.history {background:var(--ivory)}
+.timeline {max-width:850px;margin:50px auto 0;position:relative}
+.timeline:before {
+  content:"";position:absolute;left:19px;top:8px;bottom:10px;
+  width:1px;background:var(--gold);
+}
+.timeline-item {position:relative;padding:0 0 38px 60px}
+.timeline-dot {
+  position:absolute;left:10px;top:5px;width:19px;height:19px;
+  background:var(--green);border:4px solid #e7d4a5;border-radius:50%;
+}
+.timeline-item h3 {
+  font-family:'Playfair Display',serif;color:var(--green);
+  font-size:22px;margin-bottom:8px;
+}
+.timeline-item p {color:var(--muted);font-size:14px;text-align:justify}
+.timeline-year {font-size:11px;color:var(--gold);font-weight:700;letter-spacing:2px}
+
+/* VISI MISI */
+.vision {background:var(--dark);color:white;position:relative;overflow:hidden}
+.vision:before {
+  content:"۞";position:absolute;right:-50px;top:-100px;
+  font-family:'Amiri',serif;font-size:350px;color:rgba(255,255,255,.035);
+}
+.vision .section-title {color:white}
+.vision .section-desc {color:#c0cec5}
+.vm-grid {display:grid;grid-template-columns:1fr 1.4fr;gap:25px;margin-top:45px;position:relative}
+.vm-card {
+  padding:35px;background:rgba(255,255,255,.07);
+  border:1px solid rgba(197,161,90,.35);border-radius:5px;
+}
+.vm-card h3 {font-family:'Playfair Display',serif;color:#e2c486;font-size:25px;margin-bottom:20px}
+.vm-card p {color:#e2e8e2;font-size:15px}
+.vm-card ol {padding-left:20px;color:#e2e8e2;font-size:13px}
+.vm-card li {padding:7px 0 7px 5px}
+.note {font-size:11px;color:#b8c7bd;margin-top:18px;font-style:italic}
+
+/* PROGRAM */
+.program {background:var(--cream)}
+.card-grid {display:grid;grid-template-columns:repeat(2,1fr);gap:25px;margin-top:45px}
+.info-card {
+  background:white;padding:32px;border-radius:5px;
+  border-bottom:3px solid var(--gold);box-shadow:var(--shadow);
+  transition:.3s;
+}
+.info-card:hover {transform:translateY(-7px)}
+.card-icon {
+  width:53px;height:53px;display:grid;place-items:center;
+  background:#edf3ed;color:var(--green);font-size:25px;
+  border-radius:50%;margin-bottom:19px;
+}
+.info-card h3 {font-family:'Playfair Display',serif;font-size:23px;color:var(--dark);margin-bottom:12px}
+.info-card p,.info-card li {font-size:13px;color:var(--muted)}
+.info-card ul {padding-left:18px;margin-top:12px}
+.info-card li {padding:4px 0}
+.schedule {
+  display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:15px;
+}
+.schedule div {background:var(--cream);padding:12px;font-size:12px;color:var(--dark)}
+.schedule strong {display:block;color:var(--green)}
+
+/* MEMBERSHIP */
+.membership {background:var(--ivory)}
+.member-grid {display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;margin-top:40px}
+.member-image img {width:100%;height:390px;object-fit:cover;background:#e2dfd1}
+.check-list {list-style:none;margin:22px 0}
+.check-list li {padding:9px 0;font-size:13px;color:var(--muted);border-bottom:1px solid #eee}
+.check-list li:before {content:"✦";color:var(--gold);margin-right:12px}
+.member-note {background:var(--cream);padding:17px;border-left:3px solid var(--gold);font-size:12px}
+
+/* PRESTASI */
+.achievements {background:var(--green);color:white}
+.achievements .section-title {color:white}
+.achievements .section-desc {color:#d0ddd3}
+.achievement-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.achievement-card {
+  padding:30px 22px;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);text-align:center;
+  transition:.3s;
+}
+.achievement-card:hover {background:rgba(255,255,255,.15);transform:translateY(-5px)}
+.achievement-card .symbol {font-size:36px;color:#dfc181;margin-bottom:15px}
+.achievement-card h3 {font-family:'Playfair Display',serif;font-size:20px;margin-bottom:10px}
+.achievement-card p {font-size:12px;color:#d0ddd3}
+.achievement-note {text-align:center;font-size:11px;color:#c6d4ca;margin-top:25px}
+
+/* GALLERY */
+.gallery {background:var(--cream)}
+.filter-buttons {display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:30px 0}
+.filter-btn {
+  padding:9px 17px;border:1px solid #d7d9ce;background:transparent;
+  color:var(--dark);font-size:11px;transition:.3s;
+}
+.filter-btn.active,.filter-btn:hover {background:var(--green);color:white;border-color:var(--green)}
+.gallery-grid {display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.gallery-item {
+  position:relative;flex:0 0 calc((100% - 30px) / 3);
+  height:260px;overflow:hidden;cursor:pointer;
+  background:#e4e0d3;
+}
+.gallery-item img {width:100%;height:100%;object-fit:cover;transition:.5s}
+.gallery-item:hover img {transform:scale(1.08)}
+.gallery-caption {
+  position:absolute;bottom:0;left:0;width:100%;
+  padding:35px 17px 15px;color:white;font-size:12px;font-weight:600;
+  background:linear-gradient(transparent,rgba(0,0,0,.8));
+  cursor:pointer;
+}
+.gallery-caption:focus-visible {outline:2px solid white;outline-offset:-4px}
+.gallery-item.hide {display:none}
+.gallery-zoom {
+  position:absolute;right:12px;top:10px;z-index:1;
+  border:0;background:rgba(0,0,0,.4);color:white;font-size:23px;
+  line-height:1;padding:5px;cursor:zoom-in;
+}
+.gallery-zoom:focus-visible {outline:2px solid white}
+
+/* LIGHTBOX */
+.lightbox {
+  position:fixed;inset:0;background:rgba(0,0,0,.92);
+  z-index:2000;display:none;align-items:center;justify-content:center;
+  padding:30px;
+}
+.lightbox.show {display:flex}
+.lightbox img {max-width:90%;max-height:85vh;object-fit:contain}
+.lightbox-close {
+  position:absolute;right:30px;top:20px;color:white;
+  font-size:35px;background:none;border:0
+}
+
+/* ORGANIZATION */
+.organization {background:var(--ivory)}
+.org-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.org-card {
+  text-align:center;padding:30px 20px;background:white;
+  border:1px solid #ece9df;box-shadow:var(--shadow);
+}
+.org-avatar {
+  width:90px;height:90px;border-radius:50%;
+  background:linear-gradient(135deg,var(--green),var(--dark));
+  display:grid;place-items:center;color:#e6c67f;
+  font-family:'Amiri',serif;font-size:35px;
+  margin:0 auto 17px;border:3px solid #e7d5a6;
+}
+.org-card h3 {font-family:'Playfair Display',serif;color:var(--dark);font-size:18px}
+.org-card p {font-size:11px;color:var(--muted);margin-top:5px}
+
+/* CONTACT */
+.contact {background:var(--cream)}
+.contact-grid {display:grid;grid-template-columns:1fr 1fr;gap:35px;margin-top:40px}
+.contact-box {
+  background:white;padding:30px;box-shadow:var(--shadow);
+}
+.contact-detail {display:flex;gap:15px;margin:20px 0;align-items:flex-start}
+.contact-icon {
+  width:42px;height:42px;flex-shrink:0;background:var(--cream);
+  display:grid;place-items:center;color:var(--green);font-size:19px;
+}
+.contact-detail h4 {font-size:13px;color:var(--dark)}
+.contact-detail p {font-size:12px;color:var(--muted)}
+.contact-box input,.contact-box textarea {
+  width:100%;padding:13px;margin:8px 0 14px;
+  border:1px solid #deded4;outline:none;background:#fffdf8;
+  font-family:inherit;font-size:12px;
+}
+.contact-box input:focus,.contact-box textarea:focus {border-color:var(--gold)}
+.contact-box textarea {height:120px;resize:vertical}
+.map-frame {width:100%;height:100%;min-height:350px;border:0}
+
+/* FOOTER */
+footer {background:var(--deep);color:white;padding:55px 8% 20px}
+.footer-grid {display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;margin-bottom:35px}
+footer h3 {font-family:'Playfair Display',serif;color:#e0c17d;font-size:21px;margin-bottom:15px}
+footer p,footer a {font-size:12px;color:#c2d0c7}
+footer a {display:block;margin:7px 0}
+footer a:hover {color:#e0c17d}
+.footer-bottom {
+  padding-top:20px;border-top:1px solid rgba(255,255,255,.15);
+  display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;
+  font-size:10px;color:#a9bbb0;
+}
+
+/* BUTTONS */
+.back-top {
+  position:fixed;bottom:25px;right:25px;width:43px;height:43px;
+  background:var(--gold);color:var(--deep);border:0;
+  font-size:20px;z-index:900;opacity:0;pointer-events:none;transition:.3s;
+}
+.back-top.show {opacity:1;pointer-events:auto}
+.whatsapp {
+  position:fixed;bottom:80px;right:25px;width:48px;height:48px;
+  background:#208b58;color:white;border-radius:50%;
+  display:grid;place-items:center;font-size:21px;z-index:900;
+  box-shadow:0 5px 15px #0002;
+}
+.whatsapp.disabled {opacity:.6}
+
+/* ANIMATION */
+.reveal {opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}
+.reveal.visible {opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1000px) {
+  .nav-links {gap:12px}
+  .nav-links a {font-size:10px}
+  .navbar {padding:0 5%}
+  section {padding:75px 6%}
+}
+@media(max-width:760px) {
+  .menu-btn {display:block}
+  .nav-links {
+    display:none;position:absolute;top:76px;left:0;width:100%;
+    background:var(--ivory);padding:20px 7%;
+    flex-direction:column;align-items:stretch;gap:0;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open {display:flex}
+  .nav-links a {padding:12px 0;font-size:13px;border-bottom:1px solid #eee}
+  .nav-links .nav-contact {text-align:center;margin-top:12px}
+  .hero {min-height:680px;height:auto}
+  .hero h1 {font-size:43px}
+  .hero:after {font-size:130px;right:5%}
+  .about-grid,.vm-grid,.member-grid,.contact-grid {grid-template-columns:1fr;gap:30px}
+  .card-grid {grid-template-columns:1fr}
+  .achievement-grid,.org-grid {grid-template-columns:1fr 1fr}
+  .gallery-grid {gap:9px}
+  .gallery-item {flex-basis:calc((100% - 9px) / 2);height:190px}
+  .footer-grid {grid-template-columns:1fr 1fr}
+  .footer-grid > div:first-child {grid-column:1/-1}
+  .about-image img {height:320px}
+}
+@media(max-width:450px) {
+  section {padding:65px 6%}
+  .hero h1 {font-size:36px}
+  .hero p {font-size:13px}
+  .hero-note {margin-top:40px}
+  .achievement-grid,.org-grid {grid-template-columns:1fr}
+  .gallery-item {height:150px}
+  .schedule {grid-template-columns:1fr}
+  .footer-grid {grid-template-columns:1fr}
+  .footer-grid > div:first-child {grid-column:auto}
+  .footer-bottom {flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+  <a href="#home" class="logo">
+    <div class="logo-mark">خ</div>
+    <div class="logo-text">
+      <strong>ICC</strong>
+      <small>ISLAMIC CALLIGRAPHY CENTER</small>
+    </div>
+  </a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Beranda</a>
+    <a href="#profil">Profil</a>
+    <a href="#sejarah">Sejarah</a>
+    <a href="#program">Program</a>
+    <a href="#prestasi">Prestasi</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#organisasi">Pengurus</a>
+    <a href="#kontak" class="nav-contact">Kontak</a>
+  </div>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="hero-content">
+   <div class="hero-label">Pondok Pesantren Karangasem · Paciran · Lamongan</div>
+   <h1>Selamat Datang di <span>Islamic Calligraphy Center</span></h1>
+   <p>Mengembangkan Bakat, Melestarikan Seni Kaligrafi Islam. Wadah bagi generasi muda untuk mengenal, mempelajari, dan mengembangkan keindahan seni tulisan Arab.</p>
+   <div class="hero-buttons">
+     <a href="#profil" class="btn btn-gold">KENALI ICC &nbsp; →</a>
+     <a href="#galeri" class="btn btn-outline">LIHAT KEGIATAN</a>
+   </div>
+   <div class="hero-note">ART · CREATIVITY · ISLAMIC CULTURE</div>
+ </div>
+</section>
+
+<!-- PROFIL -->
+<section class="about" id="profil">
+ <div class="container about-grid reveal">
+  <div class="about-image">
+    <img src="images/profil.jpg" alt="Pembelajaran kaligrafi di Islamic Calligraphy Center"
+    onerror="this.style.background='#d8dfd2'">
+  </div>
+  <div class="about-copy">
+    <div class="section-tag">Tentang Kami</div>
+    <h2 class="section-title">Mengenal Islamic Calligraphy Center</h2>
+    <div class="gold-line"></div>
+    <p>Islamic Calligraphy Center (ICC) merupakan wadah pengembangan bakat dan keterampilan seni kaligrafi Islam yang berada di lingkungan Pondok Pesantren Karangasem, Paciran, Lamongan.</p>
+    <p>ICC menjadi tempat bagi para santri dan peserta didik untuk mempelajari, mengembangkan, serta mengasah kemampuan dalam seni menulis kaligrafi Arab.</p>
+    <p>Melalui pembelajaran dan latihan yang terarah, ICC berupaya menjaga keberlangsungan seni kaligrafi Islam sekaligus mendorong kreativitas generasi muda.</p>
+    <div class="about-highlight">"Menorehkan keindahan huruf, menyampaikan nilai melalui seni."</div>
+  </div>
+ </div>
+</section>
+
+<!-- SEJARAH -->
+<section class="history" id="sejarah">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Perjalanan Kami</div>
+   <h2 class="section-title">Sejarah Perkembangan ICC</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Perjalanan dari sebuah kegiatan pembelajaran sederhana hingga menjadi wadah pengembangan seni kaligrafi Islam.</p>
+  </div>
+
+  <div class="timeline">
+   <div class="timeline-item reveal">
+    <div class="timeline-dot"></div>
+    <div class="timeline-year">2010</div>
+    <h3>Awal Perintisan</h3>
+    <p>Kegiatan pembelajaran kaligrafi mulai dirintis oleh salah satu pengurus yang saat itu bertugas sebagai tenaga tata usaha di SMP. Berbekal pengalaman belajar kaligrafi sebelumnya, beliau berinisiatif mengembangkan keterampilan tersebut kepada para peserta didik.</p>
+   </div>
+
+   <div class="timeline-item reveal">
+    <div class="timeline-dot"></div>
+    <div class="timeline-year">TAHAP PENGEMBANGAN</div>
+    <h3>Mulai Mendapat Dukungan</h3>
+    <p>Pada awalnya kegiatan berjalan secara mandiri dengan biaya pribadi. Seiring bertambahnya peserta dan prestasi dalam berbagai perlombaan, kegiatan tersebut mulai mendapatkan dukungan dari lembaga.</p>
+   </div>
+
+   <div class="timeline-item reveal">
+    <div class="timeline-dot"></div>
+    <div class="timeline-year">MASA PSTQ</div>
+    <h3>Padepokan Seni dan Tilawatil Quran</h3>
+    <p>Setelah peserta didik lulus, dibentuk wadah agar mereka tetap dapat berlatih. Wadah ini bernama PSTQ (Padepokan Seni dan Tilawatil Quran), dengan beberapa cabang kegiatan seperti kaligrafi, Syarhil Quran, dan Qiraah.</p>
+   </div>
+
+   <div class="timeline-item reveal">
+    <div class="timeline-dot"></div>
+    <div class="timeline-year">2025</div>
+    <h3>Transformasi Menjadi ICC</h3>
+    <p>Seiring berkembangnya jumlah peserta dari berbagai jenjang pendidikan, PSTQ bertransformasi menjadi Islamic Calligraphy Center (ICC). Perubahan ini bertujuan membuka kesempatan belajar yang lebih luas bagi peserta dari berbagai lembaga pendidikan.</p>
+   </div>
+
+   <div class="timeline-item reveal">
+    <div class="timeline-dot"></div>
+    <div class="timeline-year">SAAT INI</div>
+    <h3>Fokus Pengembangan Kaligrafi</h3>
+    <p>ICC saat ini berfokus pada pengembangan seni kaligrafi Islam sebagai wadah belajar, berkarya, dan mengembangkan potensi peserta didik.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- VISI MISI -->
+<section class="vision" id="visi">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Arah dan Tujuan</div>
+   <h2 class="section-title">Visi & Misi ICC</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Landasan dalam mengembangkan potensi dan kreativitas seni kaligrafi Islam.</p>
+  </div>
+
+  <div class="vm-grid">
+   <div class="vm-card reveal">
+    <h3>✧ Visi</h3>
+    <p>Menjadi wadah pengembangan bakat, kreativitas, dan keterampilan generasi muda dalam seni kaligrafi Islam.</p>
+   </div>
+   <div class="vm-card reveal">
+    <h3>✧ Misi</h3>
+    <ol>
+     <li>Menyediakan wadah pembelajaran seni kaligrafi Islam bagi peserta didik.</li>
+     <li>Mengembangkan potensi dan bakat peserta melalui latihan yang rutin dan terarah.</li>
+     <li>Meningkatkan keterampilan serta kreativitas dalam seni menulis kaligrafi Arab.</li>
+     <li>Mendorong peserta untuk berprestasi dalam berbagai perlombaan kaligrafi.</li>
+     <li>Memperkenalkan dan melestarikan seni kaligrafi Islam kepada masyarakat luas.</li>
+    </ol>
+   </div>
+  </div>
+  <p class="note">*Rumusan visi dan misi disusun berdasarkan hasil wawancara dan bukan kutipan resmi narasumber.</p>
+ </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="program" id="program">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Aktivitas dan Pembelajaran</div>
+   <h2 class="section-title">Program & Kegiatan</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Berbagai kegiatan untuk mendukung proses pembelajaran, pengembangan keterampilan, dan pengalaman peserta.</p>
+  </div>
+
+  <div class="card-grid">
+   <div class="info-card reveal">
+    <div class="card-icon">✒</div>
+    <h3>Latihan Rutin Mingguan</h3>
+    <p>Kegiatan pembelajaran dan pengembangan keterampilan seni kaligrafi secara rutin dan terarah.</p>
+    <div class="schedule">
+     <div><strong>Sabtu – Selasa</strong>13.00 – Waktu Asar</div>
+     <div><strong>Rabu</strong>13.00 – 16.30 WIB</div>
+    </div>
+   </div>
+
+   <div class="info-card reveal">
+    <div class="card-icon">✧</div>
+    <h3>Kunjungan & Studi Kaligrafi</h3>
+    <p>Pengalaman mengenal lingkungan seni kaligrafi melalui kunjungan ke berbagai sanggar dan lembaga.</p>
+    <ul>
+     <li>Sanggar Kaligrafi Al-Qolam Bunga</li>
+     <li>Sanggar Kaligrafi Sakal Jombang</li>
+     <li>Sanggar Kaligrafi Bekasi</li>
+     <li>PSKQ Kudus</li>
+     <li>Sanggar Sekar Jaya Malang</li>
+     <li>UIN Syarif Hidayatullah Jakarta</li>
+     <li>LEMKA Sukabumi</li>
+    </ul>
+    <p style="margin-top:12px;color:#a27b35">Catatan: Kegiatan kunjungan saat ini sedang dalam masa jeda.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- KEANGGOTAAN -->
+<section class="membership" id="keanggotaan">
+ <div class="container member-grid">
+  <div class="member-image reveal">
+   <img src="images/latihan1.jpg" alt="Peserta latihan kaligrafi"
+   onerror="this.style.background='#d8dfd2'">
+  </div>
+  <div class="reveal">
+   <div class="section-tag">Bergabung Bersama Kami</div>
+   <h2 class="section-title">Ruang Belajar untuk Semua</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">ICC terbuka bagi peserta didik yang memiliki ketertarikan untuk mempelajari dan mengembangkan seni kaligrafi Islam.</p>
+   <ul class="check-list">
+    <li>Memiliki kemauan untuk belajar.</li>
+    <li>Bersedia mengikuti kegiatan latihan.</li>
+    <li>Memiliki atau menyediakan peralatan kaligrafi yang dibutuhkan.</li>
+   </ul>
+   <p style="font-size:13px;color:var(--muted);margin-bottom:18px">
+    Peserta utama berasal dari lingkungan Pondok Pesantren Karangasem, mulai jenjang MI hingga SLTA. Peserta dari luar pondok juga dapat bergabung.
+   </p>
+   <div class="member-note">Tidak terdapat biaya kursus khusus berdasarkan hasil wawancara. Peserta hanya perlu menyediakan perlengkapan dan bahan latihan yang diperlukan.</div>
+   <br>
+   <a href="#kontak" class="btn btn-gold">INFORMASI PENDAFTARAN →</a>
+  </div>
+ </div>
+</section>
+
+<!-- PRESTASI -->
+<section class="achievements" id="prestasi">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Jejak Pencapaian</div>
+   <h2 class="section-title">Prestasi & Penghargaan</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Dokumentasi pencapaian peserta ICC dalam berbagai ajang perlombaan seni kaligrafi Islam.</p>
+  </div>
+
+  <div class="achievement-grid">
+   <div class="achievement-card reveal">
+    <div class="symbol">✧</div>
+    <h3>Tingkat MI</h3>
+    <p>Tempat dokumentasi nama lomba, tahun, peserta, dan perolehan juara.</p>
+   </div>
+   <div class="achievement-card reveal">
+    <div class="symbol">✒</div>
+    <h3>Tingkat MTs / SMP</h3>
+    <p>Tempat dokumentasi nama lomba, tahun, peserta, dan perolehan juara.</p>
+   </div>
+   <div class="achievement-card reveal">
+    <div class="symbol">🏆</div>
+    <h3>Tingkat MA / SMA / SMK</h3>
+    <p>Tempat dokumentasi nama lomba, tahun, peserta, dan perolehan juara.</p>
+   </div>
+  </div>
+  <p class="achievement-note">Data prestasi akan ditambahkan setelah dikonfirmasi berdasarkan arsip dan dokumentasi asli ICC.</p>
+ </div>
+</section>
+
+<!-- GALERI -->
+<section class="gallery" id="galeri">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Dokumentasi Visual</div>
+   <h2 class="section-title">Galeri Kegiatan ICC</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Mengabadikan setiap proses belajar, karya, dan perjalanan seni kaligrafi.</p>
+  </div>
+
+  <div class="filter-buttons">
+   <button class="filter-btn active" data-filter="all">Semua</button>
+   <button class="filter-btn" data-filter="latihan">Latihan</button>
+   <button class="filter-btn" data-filter="pembelajaran">Pembelajaran</button>
+   <button class="filter-btn" data-filter="karya">Hasil Karya</button>
+   <button class="filter-btn" data-filter="lomba">Perlombaan</button>
+   <button class="filter-btn" data-filter="kunjungan">Kunjungan</button>
+  </div>
+
+  <div class="gallery-grid">
+   <div class="gallery-item" data-category="latihan">
+    <img src="images/latihan1.jpg" alt="Latihan kaligrafi"
+    onerror="this.style.background='#d4ded2'">
+    <div class="gallery-caption">Kegiatan Latihan</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya1.jpg" alt="Hasil karya peserta"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Hasil Karya Kaligrafi</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-ayat-dekoratif-1.jpeg" alt="Karya kaligrafi ayat Al-Qur'an dengan hiasan warna-warni"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Kaligrafi Ayat Al-Qur'an Dekoratif</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-kaligrafi-kontemporer.jpeg" alt="Karya kaligrafi kontemporer dengan warna cerah"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Karya Kaligrafi Kontemporer</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-ayat-dekoratif-2.jpeg" alt="Karya kaligrafi ayat Al-Qur'an dalam bingkai ornamen"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Kaligrafi Ayat Al-Qur'an</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-santri-1.jpeg" alt="Santri memegang hasil karya kaligrafi"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Santri bersama Karya Kaligrafi</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya-santri-2.jpeg" alt="Peserta menunjukkan karya kaligrafi hias"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Karya Kaligrafi Peserta</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba1.jpg" alt="Perlombaan kaligrafi"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Dokumentasi Perlombaan</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-festival-araby.jpeg" alt="Peserta meraih penghargaan di Festival Araby"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Prestasi Festival Araby</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-mamsaka-2026.jpeg" alt="Juara kaligrafi Festival Anak Sholeh Muhammadiyah Lamongan 2026"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Festival Anak Sholeh Muhammadiyah 2026</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-ramadhan-fair-2023.jpeg" alt="Juara 2 kaligrafi UII Ramadhan Fair 2023"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Juara 2 UII Ramadhan Fair 2023</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-smada-2024.jpeg" alt="Juara 1 kaligrafi kategori SMA se-Jawa Timur 2024"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Juara 1 SMADA Muslim Competition 2024</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-fai-got-talent-2025.jpeg" alt="Juara 1 kaligrafi FAI Got Talent 2025"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Juara 1 FAI Got Talent 2025</div>
+   </div>
+   <div class="gallery-item" data-category="lomba">
+    <img src="images/lomba-festival-araby-2022.jpeg" alt="Peserta Festival Araby 2022 membawa piala"
+    onerror="this.style.background='#c5d4c8'">
+    <div class="gallery-caption">Dokumentasi Festival Araby 2022</div>
+   </div>
+   <div class="gallery-item" data-category="latihan">
+    <img src="images/latihan2.jpg" alt="Kegiatan latihan kaligrafi"
+    onerror="this.style.background='#d8d0bc'">
+    <div class="gallery-caption">Kegiatan Latihan</div>
+   </div>
+   <div class="gallery-item" data-category="pembelajaran">
+    <img src="images/pembelajaran.jpg" alt="Proses pembelajaran kaligrafi"
+    onerror="this.style.background='#d8d0bc'">
+    <div class="gallery-caption">Proses Pembelajaran</div>
+   </div>
+   <div class="gallery-item" data-category="pembelajaran">
+    <img src="images/pembelajaran2.jpg" alt="Proses pembelajaran kaligrafi"
+    onerror="this.style.background='#d8d0bc'">
+    <div class="gallery-caption">Proses Pembelajaran</div>
+   </div>
+   <div class="gallery-item" data-category="kunjungan">
+    <img src="images/kunjungan1.jpg" alt="Kunjungan sanggar"
+    onerror="this.style.background='#c7d3c9'">
+    <div class="gallery-caption">Kunjungan Sanggar</div>
+   </div>
+   <div class="gallery-item" data-category="karya">
+    <img src="images/karya2.jpg" alt="Karya seni kaligrafi"
+    onerror="this.style.background='#e5d7b7'">
+    <div class="gallery-caption">Karya Seni Kaligrafi</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ORGANISASI -->
+<section class="organization" id="organisasi">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Tim Pengelola</div>
+   <h2 class="section-title">Struktur Kepengurusan</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Pihak yang berperan dalam mendukung dan mengelola kegiatan Islamic Calligraphy Center.</p>
+  </div>
+
+  <div class="org-grid">
+   <div class="org-card reveal">
+    <div class="org-avatar">✧</div>
+    <h3>Bagian Pendidikan</h3>
+    <p>Penanggung Jawab</p>
+    <p>Pondok Pesantren Karangasem</p>
+   </div>
+   <div class="org-card reveal">
+    <div class="org-avatar">خ</div>
+    <h3>Pembina ICC</h3>
+    <p>Koordinator / Ketua ICC</p>
+    <p>Nama lengkap menunggu konfirmasi</p>
+   </div>
+   <div class="org-card reveal">
+    <div class="org-avatar">ك</div>
+    <h3>Khansah Amaliah</h3>
+    <p>Ketua Latihan</p>
+   </div>
+  </div>
+  <p class="achievement-note" style="color:var(--muted)">Informasi nama lengkap dan jabatan lainnya dapat diperbarui setelah dikonfirmasi kepada pengurus.</p>
+ </div>
+</section>
+
+<!-- KONTAK -->
+<section class="contact" id="kontak">
+ <div class="container">
+  <div class="center reveal">
+   <div class="section-tag">Hubungi Kami</div>
+   <h2 class="section-title">Kontak & Lokasi</h2>
+   <div class="gold-line"></div>
+   <p class="section-desc">Untuk informasi kegiatan dan pendaftaran, silakan menghubungi pengurus ICC.</p>
+  </div>
+
+  <div class="contact-grid">
+   <div class="contact-box reveal">
+    <h3 style="font-family:'Playfair Display';color:var(--dark);font-size:24px">Informasi ICC</h3>
+    <div class="contact-detail">
+     <div class="contact-icon">✧</div>
+     <div><h4>Nama Lembaga</h4><p>Islamic Calligraphy Center (ICC)</p></div>
+    </div>
+    <div class="contact-detail">
+     <div class="contact-icon">⌖</div>
+     <div><h4>Alamat</h4><p>Pondok Pesantren Karangasem, Paciran, Lamongan, Jawa Timur, Indonesia.</p></div>
+    </div>
+    <div class="contact-detail">
+     <div class="contact-icon">☎</div>
+     <div><h4>Kontak Person</h4><p>Nomor WhatsApp pengurus akan ditambahkan setelah dikonfirmasi.</p></div>
+    </div>
+    <a href="#kontak" id="waButton" class="btn btn-gold">HUBUNGI PENGURUS →</a>
+   </div>
+
+   <div class="contact-box reveal">
+    <h3 style="font-family:'Playfair Display';color:var(--dark);font-size:24px">Kirim Pertanyaan</h3>
+    <form id="contactForm">
+     <label for="visitorName" style="font-size:12px">Nama</label>
+     <input id="visitorName" type="text" placeholder="Masukkan nama Anda" required>
+     <label for="visitorEmail" style="font-size:12px">Email</label>
+     <input id="visitorEmail" type="email" placeholder="Masukkan email Anda" required>
+     <label for="visitorMessage" style="font-size:12px">Pesan</label>
+     <textarea id="visitorMessage" placeholder="Tuliskan pertanyaan Anda..." required></textarea>
+     <button type="submit" class="btn btn-gold">KIRIM PESAN →</button>
+     <p id="formStatus" style="font-size:11px;margin-top:12px;color:var(--green)"></p>
+    </form>
+   </div>
+  </div>
+  <div style="margin-top:30px;border:1px solid #e8e2d3;min-height:350px">
+   <iframe class="map-frame"
+    src="https://www.google.com/maps?q=Pondok%20Pesantren%20Karangasem%20Paciran%20Lamongan&output=embed"
+    loading="lazy" title="Peta lokasi Pondok Pesantren Karangasem"
+    referrerpolicy="no-referrer-when-downgrade">
+   </iframe>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>ICC — Islamic Calligraphy Center</h3>
+    <p>Mengembangkan Bakat, Melestarikan Seni Kaligrafi Islam. Menjadi wadah pembelajaran, kreativitas, dan pengembangan potensi generasi muda dalam seni kaligrafi Islam.</p>
+   </div>
+   <div>
+    <h3>Navigasi</h3>
+    <a href="#home">Beranda</a>
+    <a href="#profil">Profil ICC</a>
+    <a href="#program">Program</a>
+    <a href="#prestasi">Prestasi</a>
+    <a href="#galeri">Galeri</a>
+   </div>
+   <div>
+    <h3>Lokasi</h3>
+    <p>Pondok Pesantren Karangasem</p>
+    <p>Paciran, Lamongan</p>
+    <p>Jawa Timur, Indonesia</p>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <span>© <span id="year"></span> Islamic Calligraphy Center. All Rights Reserved.</span>
+   <span>Website Profil ICC · Pondok Pesantren Karangasem</span>
+  </div>
+ </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+ <button class="lightbox-close" id="closeLightbox" aria-label="Tutup">×</button>
+ <img src="" alt="Foto galeri ukuran besar" id="lightboxImage">
+</div>
+
+<!-- FLOATING BUTTONS -->
+<a href="#kontak" class="whatsapp disabled" id="floatingWA" title="Informasi kontak" aria-label="Kontak ICC">☎</a>
+<button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+
+<script>
+// MENU MOBILE
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  menuBtn.textContent = navLinks.classList.contains('open') ? '×' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.textContent = '☰';
+  });
+});
+
+// ANIMASI SCROLL
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// TOMBOL KEMBALI KE ATAS
+const backTop = document.getElementById('backTop');
+
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('show', window.scrollY > 400);
+});
+
+backTop.addEventListener('click', () => {
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+// FILTER GALERI
+const filterButtons = document.querySelectorAll('.filter-btn');
+const galleryItems = document.querySelectorAll('.gallery-item');
+
+const applyGalleryFilter = filter => {
+  const shownCategories = new Set();
+
+  galleryItems.forEach(item => {
+    let show = item.dataset.category === filter;
+
+    if (filter === 'all') {
+      show = !shownCategories.has(item.dataset.category);
+      shownCategories.add(item.dataset.category);
+    }
+
+    item.classList.toggle('hide', !show);
+  });
+};
+
+const selectGalleryFilter = filter => {
+  filterButtons.forEach(button => {
+    button.classList.toggle('active', button.dataset.filter === filter);
+  });
+  applyGalleryFilter(filter);
+};
+
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    selectGalleryFilter(button.dataset.filter);
+  });
+});
+
+applyGalleryFilter('all');
+
+// LIGHTBOX GALERI
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+
+galleryItems.forEach(item => {
+  const img = item.querySelector('img');
+  const caption = item.querySelector('.gallery-caption');
+  const category = item.dataset.category;
+  const categoryButton = Array.from(filterButtons).find(button => button.dataset.filter === category);
+  const categoryLabel = categoryButton ? categoryButton.textContent.trim() : category;
+  const zoomButton = document.createElement('button');
+
+  caption.setAttribute('role', 'button');
+  caption.setAttribute('aria-label', `Lihat semua foto: ${categoryLabel}`);
+  caption.tabIndex = 0;
+  caption.addEventListener('click', event => {
+    event.stopPropagation();
+    selectGalleryFilter(category);
+  });
+  caption.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      selectGalleryFilter(category);
+    }
+  });
+
+  item.addEventListener('click', () => selectGalleryFilter(category));
+
+  zoomButton.className = 'gallery-zoom';
+  zoomButton.type = 'button';
+  zoomButton.textContent = '⊕';
+  zoomButton.setAttribute('aria-label', `Perbesar foto: ${img.alt}`);
+  item.appendChild(zoomButton);
+  zoomButton.addEventListener('click', event => {
+    event.stopPropagation();
+    lightboxImage.src = img.src;
+    lightboxImage.alt = img.alt;
+    lightbox.classList.add('show');
+  });
+});
+
+function closeLightbox() {
+  lightbox.classList.remove('show');
+  lightboxImage.src = '';
+}
+
+document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+
+lightbox.addEventListener('click', event => {
+  if(event.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', event => {
+  if(event.key === 'Escape') closeLightbox();
+});
+
+// FORMULIR PESAN
+// Demo front-end: pesan belum dikirim ke server.
+document.getElementById('contactForm').addEventListener('submit', event => {
+  event.preventDefault();
+
+  const name = document.getElementById('visitorName').value.trim();
+  const email = document.getElementById('visitorEmail').value.trim();
+  const message = document.getElementById('visitorMessage').value.trim();
+  const status = document.getElementById('formStatus');
+
+  if(!name || !email || !message) {
+    status.textContent = 'Mohon lengkapi semua kolom.';
+    return;
+  }
+
+  status.textContent = 'Terima kasih! Formulir berhasil diperiksa. Untuk pengiriman pesan, hubungkan website ke layanan backend atau email.';
+  event.target.reset();
+});
+
+// TAHUN OTOMATIS
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// KONTAK WHATSAPP
+// Isi nomor resmi pengurus dengan format 62xxxxxxxxxxx.
+// Contoh: 6281234567890 (tanpa tanda +, spasi, atau strip).
+const NOMOR_WA = '';
+
+function setupWhatsApp() {
+  const waButton = document.getElementById('waButton');
+  const floatingWA = document.getElementById('floatingWA');
+
+  if(NOMOR_WA.trim()) {
+    const link = 'https://wa.me/' + NOMOR_WA.trim();
+    waButton.href = link;
+    waButton.target = '_blank';
+    waButton.rel = 'noopener noreferrer';
+    waButton.textContent = 'HUBUNGI VIA WHATSAPP →';
+
+    floatingWA.href = link;
+    floatingWA.target = '_blank';
+    floatingWA.rel = 'noopener noreferrer';
+    floatingWA.classList.remove('disabled');
+    floatingWA.textContent = '✆';
+  } else {
+    waButton.addEventListener('click', event => {
+      event.preventDefault();
+      alert('Nomor WhatsApp resmi ICC belum ditambahkan. Silakan hubungi pengurus untuk mendapatkan informasi.');
+    });
+
+    floatingWA.title = 'Nomor WhatsApp belum tersedia';
+  }
+}
+
+setupWhatsApp();
+</script>
+
+</body>
+</html>
