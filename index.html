@@ -393,7 +393,7 @@ header:after {
 .gallery-grid {display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
 .gallery-item {
   position:relative;flex:0 0 calc((100% - 30px) / 3);
-  height:260px;overflow:hidden;cursor:pointer;
+  height:260px;overflow:hidden;cursor:pointer;border-radius:4px;
   background:#e4e0d3;
 }
 .gallery-item:after {
@@ -403,8 +403,6 @@ header:after {
   transition:opacity .35s,transform .35s;
 }
 .gallery-item:hover:after {opacity:1;transform:scale(1)}
-.gallery-item:nth-child(4n+1) {border-radius:22px 4px}
-.gallery-item:nth-child(4n+3) {border-radius:4px 22px}
 .gallery-item img {width:100%;height:100%;object-fit:cover;transition:.5s}
 .gallery-item:hover img {transform:scale(1.08)}
 .gallery-caption {
